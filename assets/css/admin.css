@@ -1,0 +1,69 @@
+/* Go Ads Audit: admin screen. All styles are scoped to .goadsaudit. */
+.goadsaudit{max-width:1100px}
+.goadsaudit-lead{font-size:14px;max-width:760px}
+.goadsaudit-grid{display:grid;grid-template-columns:3fr 2fr;gap:20px;margin-top:16px;align-items:start}
+.goadsaudit-card{background:#fff;border:1px solid #dcdcde;border-radius:6px;padding:20px 24px;margin-top:16px}
+.goadsaudit-grid .goadsaudit-card{margin-top:0}
+.goadsaudit-card h2{margin-top:0}
+.goadsaudit-consent{background:#f6f7f7;border-left:4px solid #2271b1;padding:10px 12px;max-width:760px}
+.goadsaudit-how{margin-left:18px}
+.goadsaudit-how li{margin-bottom:10px}
+.goadsaudit-inline{display:inline-block;margin:8px 8px 0 0}
+.goadsaudit-warn{color:#996800}
+.goadsaudit-foot{color:#646970;margin-top:20px}
+.goadsaudit-foot .goadsaudit-inline{margin:0}
+
+.goadsaudit-steps{display:flex;gap:8px;list-style:none;margin:18px 0 0;padding:0;counter-reset:none}
+.goadsaudit-steps li{flex:1;display:flex;align-items:center;gap:8px;background:#fff;border:1px solid #dcdcde;border-radius:6px;padding:10px 12px;margin:0;color:#646970}
+.goadsaudit-steps li span{display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:50%;background:#dcdcde;color:#1d2327;font-size:12px;font-weight:600}
+.goadsaudit-steps li.done{color:#1d2327}
+.goadsaudit-steps li.done span{background:#00a32a;color:#fff}
+.goadsaudit-steps li.now{border-color:#2271b1;color:#1d2327;font-weight:600}
+.goadsaudit-steps li.now span{background:#2271b1;color:#fff}
+
+.goadsaudit-bar{height:10px;background:#dcdcde;border-radius:6px;overflow:hidden;margin:12px 0}
+.goadsaudit-bar i{display:block;height:100%;background:#2271b1;border-radius:6px;transition:width .6s ease}
+
+.goadsaudit-hero{display:flex;gap:28px;align-items:center;background:#fff;border:1px solid #dcdcde;border-radius:6px;padding:24px;margin-top:16px}
+.goadsaudit-hero h2{font-size:20px;margin:4px 0 12px}
+.goadsaudit-kicker{margin:0;color:#646970;text-transform:uppercase;letter-spacing:.04em;font-size:11px}
+.goadsaudit-gauge{position:relative;width:140px;height:140px;flex:0 0 140px}
+.goadsaudit-gauge svg{width:140px;height:140px;transform:rotate(-90deg)}
+.goadsaudit-gauge circle{fill:none;stroke-width:10}
+.goadsaudit-gauge .track{stroke:#f0f0f1}
+.goadsaudit-gauge .value{stroke:#00a32a;stroke-linecap:round}
+.goadsaudit-mid .goadsaudit-gauge .value{stroke:#dba617}
+.goadsaudit-low .goadsaudit-gauge .value{stroke:#d63638}
+.goadsaudit-num{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.goadsaudit-num strong{font-size:34px;line-height:1}
+.goadsaudit-num span{color:#646970;font-size:12px}
+.goadsaudit-stats{display:flex;gap:28px;list-style:none;margin:0;padding:0}
+.goadsaudit-stats li{margin:0}
+.goadsaudit-stats strong{display:block;font-size:22px}
+.goadsaudit-stats span{color:#646970}
+.goadsaudit-stats .hot strong{color:#d63638}
+
+.goadsaudit-teasers{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;list-style:none;margin:0;padding:0}
+.goadsaudit-teasers li{background:#fff;border:1px solid #dcdcde;border-top:3px solid #2271b1;border-radius:6px;padding:16px;margin:0}
+.goadsaudit-teasers strong{display:block;font-size:22px;margin-bottom:4px}
+
+.goadsaudit-cats{list-style:none;margin:0;padding:0}
+.goadsaudit-cats li{display:grid;grid-template-columns:1fr 120px 34px;gap:10px;align-items:center;margin:0 0 8px}
+.goadsaudit-cats .goadsaudit-bar{margin:0}
+.goadsaudit-cats b{text-align:right}
+
+.goadsaudit-titles{margin:0 0 0 20px}
+.goadsaudit-titles li{margin-bottom:8px}
+.goadsaudit-titles em{color:#646970;font-style:normal;font-size:12px;margin-left:6px}
+.goadsaudit-sev{display:inline-block;font-size:11px;font-weight:600;border-radius:10px;padding:1px 8px;margin-right:6px;background:#f0f0f1;color:#50575e}
+.goadsaudit-sev-kritik,.goadsaudit-sev-yuksek{background:#fcf0f1;color:#b32d2e}
+.goadsaudit-sev-orta{background:#fcf9e8;color:#996800}
+.goadsaudit-next{border-left:4px solid #2271b1}
+
+@media (max-width:960px){
+	.goadsaudit-grid{grid-template-columns:1fr}
+	.goadsaudit-teasers{grid-template-columns:1fr}
+	.goadsaudit-hero{flex-direction:column;align-items:flex-start}
+	.goadsaudit-steps{flex-direction:column}
+	.goadsaudit .goadsaudit-card .button{white-space:normal;height:auto;max-width:100%;line-height:1.4;padding-top:8px;padding-bottom:8px}
+}

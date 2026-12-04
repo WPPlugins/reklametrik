@@ -1,0 +1,519 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Reklametrik 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/go-ads-audit\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: tr_TR\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Domain: go-ads-audit\n"
+
+#: includes/class-go-ads-audit-api.php:62
+msgid "The service returned an unexpected answer."
+msgstr "Hizmet beklenmeyen bir yanıt döndürdü."
+
+#: includes/class-go-ads-audit-admin.php:55
+#: includes/class-go-ads-audit-admin.php:56 views/page.php:46
+msgid "Reklametrik"
+msgstr "Reklametrik"
+
+#: includes/class-go-ads-audit-admin.php:74
+msgid "Open"
+msgstr "Aç"
+
+#: includes/class-go-ads-audit-admin.php:149
+msgid "You are not allowed to do this."
+msgstr "Bu işlem için yetkiniz yok."
+
+#: includes/class-go-ads-audit-admin.php:220
+msgid "Please enter your name."
+msgstr "Adınızı yazın."
+
+#: includes/class-go-ads-audit-admin.php:221
+msgid "Please enter a valid e-mail address."
+msgstr "Geçerli bir e-posta adresi yazın."
+
+#: includes/class-go-ads-audit-admin.php:222
+msgid "The Google Ads customer ID must have 10 digits (123-456-7890)."
+msgstr "Google Ads müşteri kimliği 10 haneli olmalı (123-456-7890)."
+
+#: includes/class-go-ads-audit-admin.php:223
+msgid "Please describe your business or what you sell."
+msgstr "Sektörünüzü veya ne sattığınızı yazın."
+
+#: includes/class-go-ads-audit-admin.php:224
+msgid "Please choose whether you apply for a business or as an individual."
+msgstr "Başvurunun işletme adına mı, bireysel mi olduğunu seçin."
+
+#: includes/class-go-ads-audit-admin.php:225
+msgid "Please confirm that the data may be sent to the service."
+msgstr "Devam etmek için verilerin hizmete gönderilmesini onaylayın."
+
+#: includes/class-go-ads-audit-admin.php:226
+msgid "Please choose the country your ads target."
+msgstr "Lütfen reklamlarınızın hedeflediği ülkeyi seçin."
+
+#: includes/class-go-ads-audit-admin.php:227
+msgid "One of the fields is not valid."
+msgstr "Alanlardan biri geçerli değil."
+
+#. translators: %s: technical error message.
+#: includes/class-go-ads-audit-admin.php:241
+#, php-format
+msgid "The service could not be reached. Please try again in a few minutes. (%s)"
+msgstr "Hizmete ulaşılamadı. Lütfen birkaç dakika sonra tekrar deneyin. (%s)"
+
+#: includes/class-go-ads-audit-admin.php:255
+msgid "The free preview is not available at the moment. Please try again later."
+msgstr "Ücretsiz ön izleme şu an açık değil. Lütfen daha sonra tekrar deneyin."
+
+#: includes/class-go-ads-audit-admin.php:256
+msgid "Too many applications were sent from this server in the last hour. Please try again later."
+msgstr "Son bir saatte bu sunucudan çok fazla başvuru gönderildi. Lütfen daha sonra tekrar deneyin."
+
+#: includes/class-go-ads-audit-admin.php:257
+msgid "A preview already exists for this Google Ads account. If the account is yours, sign in on the service website with the e-mail address used for it."
+msgstr "Bu Google Ads hesabı için daha önce ön izleme oluşturulmuş. Hesap size aitse, hizmetin sitesinde o başvuruda kullanılan e-posta adresiyle giriş yapın."
+
+#: includes/class-go-ads-audit-admin.php:258
+msgid "The free preview limit has been reached for now. Please try again tomorrow."
+msgstr "Ücretsiz ön izleme sınırı şimdilik doldu. Lütfen yarın tekrar deneyin."
+
+#: includes/class-go-ads-audit-admin.php:259
+msgid "This application no longer exists on the service."
+msgstr "Bu başvuru hizmette artık bulunmuyor."
+
+#: includes/class-go-ads-audit-admin.php:261
+msgid "The service could not process the request."
+msgstr "Hizmet isteği işleyemedi."
+
+#: includes/class-go-ads-audit-admin.php:320
+msgid "A preview already exists for this account and e-mail address. We sent a sign-in link to that address; open it to see your preview on the service website."
+msgstr "Bu hesap ve e-posta adresi için zaten bir ön izleme var. O adrese bir giriş bağlantısı gönderdik; ön izlemenizi hizmetin sitesinde görmek için bağlantıyı açın."
+
+#: includes/class-go-ads-audit-admin.php:322
+msgid "Application received. Check your inbox and confirm your e-mail address to start the audit."
+msgstr "Başvurunuz alındı. Denetimi başlatmak için gelen kutunuzu kontrol edip e-posta adresinizi doğrulayın."
+
+#: includes/class-go-ads-audit-admin.php:338
+msgid "The verification e-mail was sent again."
+msgstr "Doğrulama e-postası yeniden gönderildi."
+
+#: includes/class-go-ads-audit-admin.php:340
+msgid "The e-mail could not be sent right now. Please wait a few minutes before trying again."
+msgstr "E-posta şu an gönderilemedi. Lütfen birkaç dakika bekleyip tekrar deneyin."
+
+#: includes/class-go-ads-audit-admin.php:359
+msgid "Access confirmed. The audit is starting."
+msgstr "Erişim doğrulandı. Denetim başlıyor."
+
+#: includes/class-go-ads-audit-admin.php:360
+msgid "The invitation does not appear to be accepted yet. It can take a minute to show up after you accept it."
+msgstr "Davet henüz kabul edilmiş görünmüyor. Kabul ettikten sonra görünmesi bir dakika sürebilir."
+
+#: includes/class-go-ads-audit-admin.php:361
+msgid "Access was checked a moment ago. Please wait two minutes before checking again."
+msgstr "Erişim az önce kontrol edildi. Yeniden kontrol etmeden önce iki dakika bekleyin."
+
+#: includes/class-go-ads-audit-admin.php:362
+msgid "Access could not be checked right now. Please try again in a few minutes."
+msgstr "Erişim şu an kontrol edilemedi. Lütfen birkaç dakika sonra tekrar deneyin."
+
+#: includes/class-go-ads-audit-admin.php:378
+msgid "The application was removed from this site. Your preview stays available on the service website."
+msgstr "Başvuru bu siteden kaldırıldı. Ön izlemeniz hizmetin sitesinde durmaya devam ediyor."
+
+#: views/page.php:22
+msgid "Application"
+msgstr "Başvuru"
+
+#: views/page.php:23
+msgid "Access"
+msgstr "Erişim"
+
+#: views/page.php:24
+msgid "Audit"
+msgstr "Denetim"
+
+#: views/page.php:25
+msgid "Preview"
+msgstr "Ön izleme"
+
+#: views/page.php:47
+msgid "A free preview audit of your Google Ads account: account score, category scores and the list of findings. Your account is only read; nothing in it is changed."
+msgstr "Google Ads hesabınızın ücretsiz ön izleme denetimi: hesap puanı, kategori puanları ve bulguların listesi. Hesabınız yalnızca okunur; hiçbir şey değiştirilmez."
+
+#: views/page.php:60
+msgid "Start your free preview"
+msgstr "Ücretsiz ön izlemenizi başlatın"
+
+#: views/page.php:66
+msgid "Your name"
+msgstr "Adınız"
+
+#: views/page.php:70
+msgid "E-mail address"
+msgstr "E-posta adresi"
+
+#: views/page.php:72
+msgid "A verification link is sent to this address; the audit starts after you open it."
+msgstr "Bu adrese bir doğrulama bağlantısı gönderilir; denetim, bağlantıyı açtıktan sonra başlar."
+
+#: views/page.php:75
+msgid "Google Ads customer ID"
+msgstr "Google Ads müşteri kimliği"
+
+#: views/page.php:77
+msgid "The 10-digit number shown at the top right of your Google Ads account."
+msgstr "Google Ads hesabınızın sağ üst köşesinde görünen 10 haneli numara."
+
+#: views/page.php:80
+msgid "What do you sell?"
+msgstr "Ne satıyorsunuz?"
+
+#: views/page.php:82
+msgid "Your sector, product or service in a few words."
+msgstr "Sektörünüz, ürününüz veya hizmetiniz, birkaç kelimeyle."
+
+#: views/page.php:85
+msgid "Business model"
+msgstr "İş modeli"
+
+#: views/page.php:90
+msgid "Detect from the account"
+msgstr "Hesaptan belirlensin"
+
+#: views/page.php:91
+msgid "Online store"
+msgstr "Çevrimiçi mağaza"
+
+#: views/page.php:92
+msgid "Lead generation (forms, calls, messages)"
+msgstr "Müşteri adayı toplama (form, arama, mesaj)"
+
+#: views/page.php:93
+msgid "Local business"
+msgstr "Yerel işletme"
+
+#: views/page.php:94
+msgid "Both sales and leads"
+msgstr "Hem satış hem müşteri adayı"
+
+#: views/page.php:105
+msgid "Target country"
+msgstr "Hedef ülke"
+
+#: views/page.php:109
+msgid "Choose a country"
+msgstr "Ülke seçin"
+
+#: views/page.php:114
+msgid "The main country your ads target. Search volumes and market data in the audit are read for this country."
+msgstr "Reklamlarınızın hedeflediği ana ülke. Denetimdeki arama hacimleri ve pazar verisi bu ülke için okunur."
+
+#: views/page.php:118
+msgid "Brand terms (optional)"
+msgstr "Marka terimleri (isteğe bağlı)"
+
+#: views/page.php:120
+msgid "How people write your brand name, separated by commas. Lets the audit tell brand searches from generic ones."
+msgstr "Markanızın yazılış biçimleri, virgülle ayırın. Denetimin marka aramalarını genel aramalardan ayırmasını sağlar."
+
+#: views/page.php:123
+msgid "Applying as"
+msgstr "Başvuru türü"
+
+#: views/page.php:127
+msgid "A business"
+msgstr "İşletme adına"
+
+#: views/page.php:128
+msgid "An individual"
+msgstr "Bireysel"
+
+#. translators: 1: service website address, 2: opening link tag to the privacy policy, 3: closing link tag.
+#: views/page.php:139
+#, php-format
+msgid "I agree that the information in this form and the address of this site are sent to %1$s to prepare the audit, and I have read the %2$sprivacy policy%3$s."
+msgstr "Bu formdaki bilgilerin ve bu sitenin adresinin, denetimin hazırlanması için %1$s adresine gönderilmesini kabul ediyorum; %2$sgizlilik politikasını%3$s okudum."
+
+#: views/page.php:147
+msgid "Start the free preview"
+msgstr "Ücretsiz ön izlemeyi başlat"
+
+#: views/page.php:148
+msgid "No payment or card details are requested for the preview."
+msgstr "Ön izleme için ödeme veya kart bilgisi istenmez."
+
+#: views/page.php:153
+msgid "How it works"
+msgstr "Nasıl çalışır?"
+
+#: views/page.php:155
+msgid "Apply and confirm your e-mail."
+msgstr "Başvurun ve e-postanızı doğrulayın."
+
+#: views/page.php:155
+msgid "Nothing starts until you open the verification link."
+msgstr "Doğrulama bağlantısını açana kadar hiçbir şey başlamaz."
+
+#: views/page.php:156
+msgid "Accept the link invitation."
+msgstr "Bağlantı davetini kabul edin."
+
+#: views/page.php:156
+msgid "An invitation is sent to your Google Ads account; accepting it takes a minute and can be removed at any time."
+msgstr "Google Ads hesabınıza bir davet gönderilir; kabul etmek bir dakika sürer ve bağlantı dilediğiniz an kaldırılabilir."
+
+#: views/page.php:157
+msgid "The audit runs."
+msgstr "Denetim çalışır."
+
+#: views/page.php:157
+msgid "The account and its landing pages are checked. It takes about half an hour."
+msgstr "Hesap ve açılış sayfaları incelenir. Yaklaşık yarım saat sürer."
+
+#: views/page.php:158
+msgid "See your preview here."
+msgstr "Ön izlemenizi burada görün."
+
+#: views/page.php:158
+msgid "Account score, category scores and the titles of all findings appear on this screen."
+msgstr "Hesap puanı, kategori puanları ve bütün bulguların başlıkları bu ekranda görünür."
+
+#: views/page.php:160
+msgid "What is free and what is not"
+msgstr "Ne ücretsiz, ne değil?"
+
+#: views/page.php:161
+msgid "Everything this plugin does is free: the application, the audit and the preview shown here. The full report (evidence for every finding, step-by-step fixes, ready-made lists and the PDF) is a separate paid service delivered on the service website; this plugin does not sell or unlock it."
+msgstr "Bu eklentinin yaptığı her şey ücretsizdir: başvuru, denetim ve burada gösterilen ön izleme. Tam rapor (her bulgunun kanıtı, adım adım çözümler, hazır listeler ve PDF) hizmetin sitesinde sunulan ayrı, ücretli bir hizmettir; bu eklenti onu satmaz ve kilidini açmaz."
+
+#: views/page.php:162
+msgid "See what the full report contains"
+msgstr "Tam raporda neler olduğuna bakın"
+
+#: views/page.php:169
+msgid "Check your inbox"
+msgstr "Gelen kutunuzu kontrol edin"
+
+#. translators: %s: e-mail address.
+#: views/page.php:174
+#, php-format
+msgid "A preview already exists for this Google Ads account and %s. For your security its address is only sent by e-mail: open the sign-in link we sent to see the preview on the service website."
+msgstr "Bu Google Ads hesabı ve %s için zaten bir ön izleme var. Güvenliğiniz için adresi yalnızca e-postayla gönderilir: ön izlemeyi hizmetin sitesinde görmek için gönderdiğimiz giriş bağlantısını açın."
+
+#: views/page.php:179 views/page.php:214
+msgid "Start a new application"
+msgstr "Yeni başvuru başlat"
+
+#: views/page.php:185
+msgid "The status could not be loaded"
+msgstr "Durum yüklenemedi"
+
+#: views/page.php:186
+msgid "Your application is stored on this site. Reload this page in a few minutes to try again."
+msgstr "Başvurunuz bu sitede kayıtlı. Yeniden denemek için birkaç dakika sonra bu sayfayı yenileyin."
+
+#: views/page.php:187
+msgid "Try again"
+msgstr "Yeniden dene"
+
+#: views/page.php:188
+msgid "Remove the application from this site"
+msgstr "Başvuruyu bu siteden kaldır"
+
+#: views/page.php:212
+msgid "This application was cancelled"
+msgstr "Bu başvuru iptal edildi"
+
+#: views/page.php:213
+msgid "You can start a new application at any time."
+msgstr "Dilediğiniz zaman yeni bir başvuru başlatabilirsiniz."
+
+#: views/page.php:220
+msgid "Confirm your e-mail address"
+msgstr "E-posta adresinizi doğrulayın"
+
+#. translators: %s: e-mail address.
+#: views/page.php:225
+#, php-format
+msgid "We sent a verification link to %s. Open it to start the audit. If you cannot find it, check the spam folder."
+msgstr "%s adresine bir doğrulama bağlantısı gönderdik. Denetimi başlatmak için bağlantıyı açın. Bulamazsanız spam klasörüne bakın."
+
+#: views/page.php:230
+msgid "The link is required so that nobody can request an audit of an account that is not theirs."
+msgstr "Bağlantı, kimsenin kendisine ait olmayan bir hesap için denetim isteyememesi için gereklidir."
+
+#: views/page.php:231
+msgid "Send the e-mail again"
+msgstr "E-postayı yeniden gönder"
+
+#: views/page.php:237
+msgid "Accept the link invitation in Google Ads"
+msgstr "Google Ads'te bağlantı davetini kabul edin"
+
+#: views/page.php:239
+msgid "The invitation could not be sent automatically. Our team has been notified and will send it shortly; you do not need to do anything."
+msgstr "Davet kendiliğinden gönderilemedi. Ekibimize bildirildi, kısa süre içinde gönderilecek; bir şey yapmanıza gerek yok."
+
+#: views/page.php:241
+msgid "The invitation is being sent to your account. This page updates by itself."
+msgstr "Davet hesabınıza gönderiliyor. Bu sayfa kendiliğinden güncellenir."
+
+#. translators: 1: Google Ads customer ID of the applicant, 2: customer ID of the service manager account.
+#: views/page.php:247
+#, php-format
+msgid "A link invitation was sent to your Google Ads account %1$s from the manager account %2$s."
+msgstr "%2$s numaralı yönetici hesabından %1$s numaralı Google Ads hesabınıza bir bağlantı daveti gönderildi."
+
+#: views/page.php:254
+msgid "Open Google Ads and go to Admin > Access and security."
+msgstr "Google Ads'i açın ve Yönetici > Erişim ve güvenlik sayfasına gidin."
+
+#: views/page.php:255
+msgid "Open the Managers tab."
+msgstr "Yöneticiler sekmesini açın."
+
+#: views/page.php:256
+msgid "Find the invitation and choose Accept."
+msgstr "Daveti bulun ve Kabul et'i seçin."
+
+#: views/page.php:258
+msgid "The audit only reads your account. You can remove the link in the same screen at any time."
+msgstr "Denetim hesabınızı yalnızca okur. Bağlantıyı aynı ekrandan dilediğiniz an kaldırabilirsiniz."
+
+#: views/page.php:261
+msgid "I accepted it, check now"
+msgstr "Kabul ettim, şimdi kontrol et"
+
+#: views/page.php:271
+msgid "There is not enough data to audit yet"
+msgstr "Henüz denetlenecek kadar veri yok"
+
+#: views/page.php:272
+msgid "The account had no spend in the last 90 days, so a preview could not be prepared. You can try again from the service website once your ads have been running."
+msgstr "Hesapta son 90 günde harcama olmadığı için ön izleme hazırlanamadı. Reklamlarınız yayına girdikten sonra hizmetin sitesinden yeniden deneyebilirsiniz."
+
+#: views/page.php:274
+msgid "Your application is being reviewed"
+msgstr "Başvurunuz inceleniyor"
+
+#: views/page.php:275
+msgid "Our team needs to check a detail before the audit continues. We will contact you by e-mail."
+msgstr "Denetim sürmeden önce ekibimizin bir ayrıntıyı kontrol etmesi gerekiyor. Size e-postayla ulaşacağız."
+
+#: views/page.php:277
+msgid "Your account is being audited"
+msgstr "Hesabınız denetleniyor"
+
+#: views/page.php:280
+msgid "The account data is read, the landing pages are visited and the checks are run. It takes about half an hour; you will also get an e-mail when it is ready."
+msgstr "Hesap verileri okunuyor, açılış sayfaları ziyaret ediliyor ve kontroller çalışıyor. Yaklaşık yarım saat sürer; hazır olduğunda e-posta da alırsınız."
+
+#: views/page.php:281
+msgid "You can close this page. It updates by itself while it is open."
+msgstr "Bu sayfayı kapatabilirsiniz. Açık olduğu sürece kendiliğinden güncellenir."
+
+#. translators: %s: account score.
+#: views/page.php:301
+#, php-format
+msgid "Account score: %s out of 100"
+msgstr "Hesap puanı: 100 üzerinden %s"
+
+#: views/page.php:312
+msgid "Account score"
+msgstr "Hesap puanı"
+
+#: views/page.php:321
+msgid "Your account needs urgent attention"
+msgstr "Hesabınız acil ilgi istiyor"
+
+#: views/page.php:323
+msgid "Your account works, but money is left on the table"
+msgstr "Hesabınız çalışıyor, ama para masada kalıyor"
+
+#: views/page.php:325
+msgid "Your account is in good shape; time for fine tuning"
+msgstr "Hesabınız iyi durumda; ince ayar zamanı"
+
+#: views/page.php:330
+msgid "checks run"
+msgstr "kontrol yapıldı"
+
+#: views/page.php:331
+msgid "findings"
+msgstr "bulgu çıktı"
+
+#: views/page.php:333
+msgid "high priority"
+msgstr "yüksek öncelikli"
+
+#: views/page.php:340
+msgid "What stands out at first glance"
+msgstr "İlk bakışta öne çıkanlar"
+
+#: views/page.php:351
+msgid "Category scores"
+msgstr "Kategori puanları"
+
+#: views/page.php:362
+msgid "The score weighs passed and failed checks by their importance."
+msgstr "Puan, geçen ve sorun çıkan kontrollerin önemine göre hesaplanır."
+
+#. translators: %s: number of findings.
+#: views/page.php:371
+#, php-format
+msgid "The %s findings in your account"
+msgstr "Hesabınızda bulunan %s bulgu"
+
+#: views/page.php:389
+msgid "No problems were found in the checks that could be run."
+msgstr "Çalıştırılabilen kontrollerde sorun bulunmadı."
+
+#: views/page.php:395
+msgid "The full report"
+msgstr "Tam rapor"
+
+#: views/page.php:396
+msgid "This preview is complete and stays free. The full report is a separate paid service on the service website: for every finding it adds the evidence from your account, why it matters, step-by-step fixes, ready-made keyword lists and a PDF."
+msgstr "Bu ön izleme eksiksizdir ve ücretsiz kalır. Tam rapor, hizmetin sitesindeki ayrı ve ücretli bir hizmettir: her bulgu için hesabınızdan alınan kanıtı, neden önemli olduğunu, adım adım çözümleri, hazır kelime listelerini ve PDF'i ekler."
+
+#: views/page.php:402
+msgid "The full report is currently produced in Turkish only; the English edition is in preparation."
+msgstr "Tam rapor şu an yalnızca Türkçe üretiliyor; İngilizce sürümü hazırlanıyor."
+
+#: views/page.php:405
+msgid "Open your full report"
+msgstr "Tam raporunuzu açın"
+
+#: views/page.php:407
+msgid "View the full report options on googleadskurulum.com"
+msgstr "Tam rapor seçeneklerini googleadskurulum.com'da görün"
+
+#: views/page.php:409
+msgid "Open your application page on googleadskurulum.com"
+msgstr "Başvuru sayfanızı googleadskurulum.com'da açın"
+
+#: views/page.php:416
+msgid "Your preview is being prepared"
+msgstr "Ön izlemeniz hazırlanıyor"
+
+#: views/page.php:417
+msgid "The audit has finished and the preview will appear here shortly. Reload this page in a minute."
+msgstr "Denetim bitti; ön izleme birazdan burada görünecek. Bir dakika sonra bu sayfayı yenileyin."
+
+#. translators: %s: application reference.
+#: views/page.php:426
+#, php-format
+msgid "Application %s."
+msgstr "Başvuru %s."
+
+#: views/page.php:431
+msgid "Open on the service website"
+msgstr "Hizmetin sitesinde aç"
+
+#: views/page.php:433
+msgid "Remove from this site"
+msgstr "Bu siteden kaldır"
